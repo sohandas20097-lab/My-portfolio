@@ -1,0 +1,28 @@
+
+        body {
+            text-align: center;
+            background-color: rgb(156, 244, 156);
+            background-image: url("me1.jpeg");
+            background-size: cover;
+            background-repeat: repeat;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        p {
+            color: rgb(21, 71, 24);
+            font-size: 20px;
+        }
+
+        div {
+            margin: 10px;
+            border-radius: 20px;
+            border: 3px solid rgb(1, 100, 40);
+            background-color: rgb(183, 195, 183);
+        }
+
+        img {
+            margin: 10px;
+            border-radius: 20px;
+            border: 3px solid rgb(10, 90, 40);
+        }
